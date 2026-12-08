@@ -41,7 +41,7 @@ docker run -d --name node \
 | `NETORA_LISTEN_HOST` | `0.0.0.0` | 监听地址 |
 | `NETORA_LISTEN_PORT` | 平台 `PORT` 或 `8080` | 不设置时优先采用平台注入的 `PORT` |
 | `NETORA_TIMEZONE` | 系统 | 统计时区 |
-| `NETORA_TRUST_PROXY_HEADERS` | `true` | 边缘终结 TLS 时还原真实客户端 IP |
+| `NETORA_TRUST_FORWARD_HEADERS` | `true` | 边缘终结 TLS 时还原真实客户端 IP |
 | `NETORA_LOG_LEVEL` | `info` | `debug`/`info`/`warn`/`error` |
 
 ## 校验产物
