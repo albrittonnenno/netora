@@ -32,6 +32,7 @@ docker run -d --name node \
 
 打开 `http://127.0.0.1:8080/` 即是管理站点。健康检查路径 `/api/health`，平台注入的 `PORT` 会被自动采用。
 
+<<<<<<< HEAD
 ## 环境变量
 
 | 变量 | 默认 | 说明 |
@@ -44,6 +45,8 @@ docker run -d --name node \
 | `NETORA_TRUST_FORWARD_HEADERS` | `true` | 边缘终结 TLS 时还原真实客户端 IP |
 | `NETORA_LOG_LEVEL` | `info` | `debug`/`info`/`warn`/`error` |
 
+=======
+>>>>>>> b9938ff8ed3dd8330fb16febb6533f7014745cbb
 ## 校验产物
 
 ```bash
